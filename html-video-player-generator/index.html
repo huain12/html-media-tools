@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free HTML Video Player Generator — Responsive MP4 Embed Code | PlayTag</title>
+<meta name="description" content="Build responsive HTML5 video player code with poster image, controls, autoplay, loop and multiple MP4/WebM sources. Live preview, copy and download.">
+<meta name="keywords" content="html video player generator, html5 video tag generator, embed mp4 in html, responsive video embed code">
+<link rel="canonical" href="https://huain12.github.io/html-media-tools/html-video-player-generator/">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#07131f">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f2f9e8">
+<meta name="theme-color" content="#07131f">
+<!-- Google Search Console / Bing Webmaster verification: add meta tags here -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PlayTag">
+<meta property="og:title" content="Free HTML Video Player Generator — Responsive MP4 Embed Code | PlayTag">
+<meta property="og:description" content="Build responsive HTML5 video player code with poster image, controls, autoplay, loop and multiple MP4/WebM sources. Live preview, copy and download.">
+<meta property="og:url" content="https://huain12.github.io/html-media-tools/html-video-player-generator/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Free HTML Video Player Generator — Responsive MP4 Embed Code | PlayTag">
+<meta name="twitter:description" content="Build responsive HTML5 video player code with poster image, controls, autoplay, loop and multiple MP4/WebM sources. Live preview, copy and download.">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="stylesheet" href="../assets/style.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EQZFM4MF0B"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-EQZFM4MF0B');</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "HTML Video Player Generator", "applicationCategory": "DeveloperApplication", "operatingSystem": "Any (web browser)", "url": "https://huain12.github.io/html-media-tools/html-video-player-generator/", "description": "Build responsive HTML5 video player code with poster image, controls, autoplay, loop and multiple MP4/WebM sources. Live preview, copy and download.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why is my video black before it plays?", "acceptedAnswer": {"@type": "Answer", "text": "Without a poster image, some browsers show a black box until the first frame loads. Add a poster URL and use preload metadata so a preview frame appears immediately."}}, {"@type": "Question", "name": "How do I make the video autoplay on mobile?", "acceptedAnswer": {"@type": "Answer", "text": "Use Autoplay together with Muted and Plays inline. Mobile browsers only allow muted inline autoplay; anything with sound needs a user tap."}}, {"@type": "Question", "name": "What size should my video file be?", "acceptedAnswer": {"@type": "Answer", "text": "For web pages, aim for under 10 MB per minute at 720p. Compress with HandBrake or a similar tool, and consider WebM for a smaller file."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://huain12.github.io/html-media-tools/"}, {"@type": "ListItem", "position": 2, "name": "HTML Video Player Generator", "item": "https://huain12.github.io/html-media-tools/"}]}</script>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="logo" href="../"><svg width="34" height="34" viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#84cc16"/><stop offset=".55" stop-color="#38bdf8"/><stop offset="1" stop-color="#facc15"/></linearGradient></defs><rect x="3" y="3" width="42" height="42" rx="12" fill="url(#lg)"/><path d="M19 14 L35 24 L19 34 Z" fill="#07131f"/></svg>Play<span>Tag</span></a>
+<button class="nav-toggle" id="navToggle" aria-label="Open menu">☰ Menu</button>
+<nav class="nav-links" id="navLinks" aria-label="Main">
+<a href="../html-audio-player-generator/">HTML Audio Player</a><a href="../html-video-player-generator/">HTML Video Player</a><a href="../youtube-embed-code-generator/">YouTube Embed Code</a><a href="../articles/">Articles</a>
+<button class="theme-btn" id="themeBtn" type="button">🌗 Theme</button>
+</nav></div></header>
+<main class="wrap">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../">Home</a> › <span>HTML Video Player Generator</span></nav>
+
+<section class="tool-head"><h1>🎬 HTML Video Player Generator</h1>
+<p>Create a responsive HTML5 <code>&lt;video&gt;</code> player with a poster image, custom size, controls, autoplay, loop, muted and playsinline options, plus a second MP4/WebM source for compatibility. Copy the code straight into any website.</p></section>
+<div class="ad-slot" data-ad-size="728x90"><small>Advertisement</small></div>
+<section class="panel"><h2>Video settings</h2>
+<div class="frow">
+<label class="f">Video URL (MP4 / WebM)<input id="vSrc1" type="url" value="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"></label>
+<label class="f">Second source URL (optional)<input id="vSrc2" type="url" placeholder="https://example.com/video.webm"></label>
+<label class="f">Poster image URL<input id="vPoster" type="url" placeholder="https://example.com/poster.jpg"></label>
+</div>
+<div class="frow">
+<label class="f">Width (px)<input id="vWidth" type="number" value="800" min="160" max="1920"></label>
+<label class="f">Height (px)<input id="vHeight" type="number" value="450" min="90" max="1080"></label>
+<label class="f">Preload<select id="vPreload"><option value="metadata" selected>metadata (recommended)</option><option value="none">none (poster only)</option><option value="auto">auto</option></select></label>
+</div>
+<div class="checks">
+<label><input type="checkbox" id="vControls" checked> Show controls</label>
+<label><input type="checkbox" id="vAutoplay"> Autoplay</label>
+<label><input type="checkbox" id="vLoop"> Loop</label>
+<label><input type="checkbox" id="vMuted"> Muted</label>
+<label><input type="checkbox" id="vPlaysinline" checked> Plays inline (mobile)</label>
+<label><input type="checkbox" id="vResponsive" checked> Responsive (16:9 wrapper)</label>
+</div>
+<p style="color:var(--muted);font-size:.92rem">Autoplay with sound is blocked by browsers — combine Autoplay + Muted + Plays inline for background-style video.</p>
+</section>
+<section class="panel"><h2>Live preview</h2><div class="preview" id="vPreview"></div></section>
+<div class="ad-slot" data-ad-size="300x250"><small>Advertisement</small></div>
+<section class="panel"><h2>Generated HTML code</h2><pre class="code" id="vCode"></pre>
+<div class="btns"><button class="btn" data-copy="vCode">📋 Copy code</button>
+<button class="btn ghost" data-download="vCode" data-filename="video-player.html">⬇ Download HTML</button>
+<button class="btn ghost" id="vReset" type="button">↺ Reset</button></div></section>
+<div class="share" aria-label="Share this page">
+<a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fhuain12.github.io%2Fhtml-media-tools%2Fhtml-video-player-generator%2F&text=HTML%20Video%20Player%20Generator" rel="noopener" target="_blank">Share on X</a>
+<a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fhuain12.github.io%2Fhtml-media-tools%2Fhtml-video-player-generator%2F" rel="noopener" target="_blank">Facebook</a>
+<a href="https://wa.me/?text=HTML%20Video%20Player%20Generator%20https%3A%2F%2Fhuain12.github.io%2Fhtml-media-tools%2Fhtml-video-player-generator%2F" rel="noopener" target="_blank">WhatsApp</a>
+<button type="button" id="copyLink">Copy link</button></div>
+<section class="article"><h2>How to embed an MP4 video in HTML</h2>
+<p>The native <code>&lt;video&gt;</code> element streams MP4 and WebM files without any plugin. A <strong>poster</strong> image shows before playback starts, which keeps the page looking finished while the video loads, and <code>preload="metadata"</code> fetches only the duration and first frame instead of the whole file.</p>
+<h3>Step by step</h3><ol>
+<li>Upload your video and copy the direct file URL.</li>
+<li>Paste it above and add a poster image URL — a bright frame from the video works best.</li>
+<li>Keep <strong>Responsive</strong> on so the player shrinks on phones while keeping its aspect ratio.</li>
+<li>Copy the code into your page. Add a WebM version as the second source for smaller file sizes in Chrome and Firefox.</li></ol>
+<h3>MP4 or WebM?</h3>
+<p>MP4 (H.264) plays in every browser including Safari. WebM is usually 20–30% smaller at the same quality. Listing MP4 first and WebM second, or the reverse, both work — the browser uses the first format it supports. Hosting the file yourself keeps full control; if the video is already on YouTube, the <a href="../youtube-embed-code-generator/">YouTube Embed Code Generator</a> is lighter. For sound-only content, see the <a href="../html-audio-player-generator/">HTML Audio Player Generator</a>.</p></section>
+<section class="faq"><h2 style="margin:30px 0 16px">Frequently asked questions</h2><details><summary>Why is my video black before it plays?</summary><p>Without a poster image, some browsers show a black box until the first frame loads. Add a poster URL and use preload metadata so a preview frame appears immediately.</p></details><details><summary>How do I make the video autoplay on mobile?</summary><p>Use Autoplay together with Muted and Plays inline. Mobile browsers only allow muted inline autoplay; anything with sound needs a user tap.</p></details><details><summary>What size should my video file be?</summary><p>For web pages, aim for under 10 MB per minute at 720p. Compress with HandBrake or a similar tool, and consider WebM for a smaller file.</p></details></section><div class="ad-slot" data-ad-size="468x60"><small>Advertisement</small></div><h2 style="margin-top:36px">More free media tools</h2><div class="grid"><a class="card reveal" href="../html-audio-player-generator/"><span class="icon">🎵</span><h3>HTML Audio Player Generator</h3><p>Generate clean HTML5 audio player code with controls, autoplay, loop, muted and multiple MP3/OGG sources. Live preview, copy and download free.</p><span class="go">Open tool →</span></a><a class="card reveal" href="../youtube-embed-code-generator/"><span class="icon">▶️</span><h3>YouTube Embed Code Generator</h3><p>Create responsive YouTube embed code from any URL or video ID with start time, privacy-enhanced nocookie mode and fullscreen. Copy and download free.</p><span class="go">Open tool →</span></a></div><script>
+(function(){var ids=["vSrc1","vSrc2","vPoster","vWidth","vHeight","vPreload","vControls","vAutoplay","vLoop","vMuted","vPlaysinline","vResponsive"];
+function val(id){var e=document.getElementById(id);return e.type==="checkbox"?e.checked:e.value;}
+function update(){var code=genVideo({sources:[val("vSrc1"),val("vSrc2")],poster:val("vPoster"),width:val("vWidth"),height:val("vHeight"),
+ preload:val("vPreload"),controls:val("vControls"),autoplay:val("vAutoplay"),loop:val("vLoop"),muted:val("vMuted"),
+ playsinline:val("vPlaysinline"),responsive:val("vResponsive")});
+ document.getElementById("vCode").textContent=code;
+ document.getElementById("vPreview").innerHTML=code||"<p>Add a video URL to preview.</p>";}
+ids.forEach(function(id){document.getElementById(id).addEventListener("input",update);document.getElementById(id).addEventListener("change",update);});
+document.getElementById("vReset").addEventListener("click",function(){location.reload();});
+update();})();
+</script>
+</main>
+<footer><div class="wrap foot">
+<a class="logo" href="../"><svg width="34" height="34" viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#84cc16"/><stop offset=".55" stop-color="#38bdf8"/><stop offset="1" stop-color="#facc15"/></linearGradient></defs><rect x="3" y="3" width="42" height="42" rx="12" fill="url(#lg)"/><path d="M19 14 L35 24 L19 34 Z" fill="#07131f"/></svg>Play<span>Tag</span></a>
+<a href="../about/">About</a><a href="../articles/">Articles</a>
+<a href="../privacy-policy/">Privacy Policy</a><a href="../terms/">Terms</a>
+<a href="../contact/">Contact</a>
+<a href="https://github.com/huain12/html-media-tools" rel="noopener">GitHub</a>
+<span>© 2026 PlayTag — free HTML media tools.</span>
+</div></footer>
+<script src="../assets/tools.js"></script>
+<script src="../assets/app.js"></script>
+<script src="../assets/ads.js" defer></script>
+</body>
+</html>

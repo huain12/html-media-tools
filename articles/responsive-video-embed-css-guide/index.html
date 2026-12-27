@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Responsive Video Embeds: The CSS Aspect-Ratio Trick Explained | PlayTag</title>
+<meta name="description" content="Make any video or iframe embed fully responsive with the padding-top aspect-ratio wrapper. Works for MP4, YouTube and Vimeo on every screen size.">
+<meta name="keywords" content="responsive video embed css">
+<link rel="canonical" href="https://huain12.github.io/html-media-tools/articles/responsive-video-embed-css-guide/">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#07131f">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f2f9e8">
+<meta name="theme-color" content="#07131f">
+<!-- Google Search Console / Bing Webmaster verification: add meta tags here -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PlayTag">
+<meta property="og:title" content="Responsive Video Embeds: The CSS Aspect-Ratio Trick Explained | PlayTag">
+<meta property="og:description" content="Make any video or iframe embed fully responsive with the padding-top aspect-ratio wrapper. Works for MP4, YouTube and Vimeo on every screen size.">
+<meta property="og:url" content="https://huain12.github.io/html-media-tools/articles/responsive-video-embed-css-guide/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Responsive Video Embeds: The CSS Aspect-Ratio Trick Explained | PlayTag">
+<meta name="twitter:description" content="Make any video or iframe embed fully responsive with the padding-top aspect-ratio wrapper. Works for MP4, YouTube and Vimeo on every screen size.">
+<link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+<link rel="stylesheet" href="../../assets/style.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EQZFM4MF0B"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-EQZFM4MF0B');</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Responsive Video Embeds: The CSS Aspect-Ratio Trick Explained", "description": "Make any video or iframe embed fully responsive with the padding-top aspect-ratio wrapper. Works for MP4, YouTube and Vimeo on every screen size.", "author": {"@type": "Organization", "name": "PlayTag Team"}, "publisher": {"@type": "Organization", "name": "PlayTag"}, "datePublished": "2026-12-28", "dateModified": "2026-12-28", "mainEntityOfPage": "https://huain12.github.io/html-media-tools/articles/responsive-video-embed-css-guide/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://huain12.github.io/html-media-tools/"}, {"@type": "ListItem", "position": 2, "name": "Articles", "item": "https://huain12.github.io/html-media-tools/articles/"}, {"@type": "ListItem", "position": 3, "name": "Responsive Video Embeds: The CSS Aspect-Ratio Trick Explained", "item": "https://huain12.github.io/html-media-tools/"}]}</script>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="logo" href="../../"><svg width="34" height="34" viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#84cc16"/><stop offset=".55" stop-color="#38bdf8"/><stop offset="1" stop-color="#facc15"/></linearGradient></defs><rect x="3" y="3" width="42" height="42" rx="12" fill="url(#lg)"/><path d="M19 14 L35 24 L19 34 Z" fill="#07131f"/></svg>Play<span>Tag</span></a>
+<button class="nav-toggle" id="navToggle" aria-label="Open menu">☰ Menu</button>
+<nav class="nav-links" id="navLinks" aria-label="Main">
+<a href="../../html-audio-player-generator/">HTML Audio Player</a><a href="../../html-video-player-generator/">HTML Video Player</a><a href="../../youtube-embed-code-generator/">YouTube Embed Code</a><a href="../../articles/">Articles</a>
+<button class="theme-btn" id="themeBtn" type="button">🌗 Theme</button>
+</nav></div></header>
+<main class="wrap">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../../">Home</a> › <a href="../../articles/">Articles</a> › <span>Responsive Video Embeds: The CSS Aspect-Ratio Trick Explained</span></nav>
+
+<article class="article"><h1>Responsive Video Embeds: The CSS Aspect-Ratio Trick Explained</h1>
+<p class="meta">By the PlayTag Team · Published 2026-12-28 · Updated 2026-12-28 · 6 min read</p>
+<div class="ad-slot" data-ad-size="728x90"><small>Advertisement</small></div>
+<p>Fixed-size video embeds overflow phone screens and leave ugly gaps on desktops. The classic fix is a wrapper div that holds the aspect ratio with percentage padding, with the player positioned absolutely inside it. Here is how it works and how to use it.</p>
+<h2>Why percentage padding works</h2><p>Percentage padding is calculated from the element's width, not its height. A wrapper with padding-top of 56.25% therefore always keeps a 16:9 shape — 9 divided by 16 — no matter how wide the screen is. The video or iframe inside is stretched to fill the wrapper with absolute positioning.</p><h2>The modern aspect-ratio property</h2><p>Newer CSS offers aspect-ratio: 16 / 9, which is cleaner and supported in all current browsers. The padding trick still wins for maximum compatibility, especially inside WordPress themes and email-safe templates, which is why our generators output the wrapper version.</p><div class="ad-slot" data-ad-size="300x250"><small>Advertisement</small></div><h2>Choosing the right ratio</h2><p>16:9 suits most video, 4:3 fits older recordings, 1:1 works for social clips, and 9:16 is the vertical Shorts and Reels format. Divide height by width and multiply by 100 to get the padding percentage for any ratio.</p><h2>Skip the maths</h2><p>Both our HTML Video Player Generator and YouTube Embed Code Generator calculate the wrapper for you — enter the width and height, tick Responsive, and copy the finished code.</p>
+<h2>Try the free tool</h2>
+<p>Skip the manual code — the <a href="../../html-video-player-generator/">HTML Video Player Generator</a> builds this for you with a live preview, then copy or download the finished HTML in one click.</p>
+<h3>Related articles</h3><ul><li><a href="../youtube-nocookie-embed-privacy-guide/">YouTube Nocookie Embeds: Privacy-Friendly Video for Your Website</a></li><li><a href="../youtube-embed-start-time-and-parameters/">YouTube Embed Parameters: Start Time, Loop, Controls and More</a></li><li><a href="../mp4-vs-webm-which-format-for-website/">MP4 vs WebM: Which Video Format Should Your Website Use?</a></li></ul>
+</article>
+<div class="share" aria-label="Share this page">
+<a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fhuain12.github.io%2Fhtml-media-tools%2Farticles%2Fresponsive-video-embed-css-guide%2F&text=Responsive%20Video%20Embeds%3A%20The%20CSS%20Aspect-Ratio%20Trick%20Explained" rel="noopener" target="_blank">Share on X</a>
+<a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fhuain12.github.io%2Fhtml-media-tools%2Farticles%2Fresponsive-video-embed-css-guide%2F" rel="noopener" target="_blank">Facebook</a>
+<a href="https://wa.me/?text=Responsive%20Video%20Embeds%3A%20The%20CSS%20Aspect-Ratio%20Trick%20Explained%20https%3A%2F%2Fhuain12.github.io%2Fhtml-media-tools%2Farticles%2Fresponsive-video-embed-css-guide%2F" rel="noopener" target="_blank">WhatsApp</a>
+<button type="button" id="copyLink">Copy link</button></div>
+<div class="ad-slot" data-ad-size="468x60"><small>Advertisement</small></div>
+<h2 style="margin-top:36px">More free media tools</h2><div class="grid"><a class="card reveal" href="../../html-audio-player-generator/"><span class="icon">🎵</span><h3>HTML Audio Player Generator</h3><p>Generate clean HTML5 audio player code with controls, autoplay, loop, muted and multiple MP3/OGG sources. Live preview, copy and download free.</p><span class="go">Open tool →</span></a><a class="card reveal" href="../../youtube-embed-code-generator/"><span class="icon">▶️</span><h3>YouTube Embed Code Generator</h3><p>Create responsive YouTube embed code from any URL or video ID with start time, privacy-enhanced nocookie mode and fullscreen. Copy and download free.</p><span class="go">Open tool →</span></a></div>
+
+</main>
+<footer><div class="wrap foot">
+<a class="logo" href="../../"><svg width="34" height="34" viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#84cc16"/><stop offset=".55" stop-color="#38bdf8"/><stop offset="1" stop-color="#facc15"/></linearGradient></defs><rect x="3" y="3" width="42" height="42" rx="12" fill="url(#lg)"/><path d="M19 14 L35 24 L19 34 Z" fill="#07131f"/></svg>Play<span>Tag</span></a>
+<a href="../../about/">About</a><a href="../../articles/">Articles</a>
+<a href="../../privacy-policy/">Privacy Policy</a><a href="../../terms/">Terms</a>
+<a href="../../contact/">Contact</a>
+<a href="https://github.com/huain12/html-media-tools" rel="noopener">GitHub</a>
+<span>© 2026 PlayTag — free HTML media tools.</span>
+</div></footer>
+<script src="../../assets/tools.js"></script>
+<script src="../../assets/app.js"></script>
+<script src="../../assets/ads.js" defer></script>
+</body>
+</html>

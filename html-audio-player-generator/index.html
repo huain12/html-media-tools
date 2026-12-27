@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free HTML Audio Player Generator — Embed MP3 Audio Online | PlayTag</title>
+<meta name="description" content="Generate clean HTML5 audio player code with controls, autoplay, loop, muted and multiple MP3/OGG sources. Live preview, copy and download free.">
+<meta name="keywords" content="html audio player generator, embed mp3 in html, html5 audio tag generator, audio player code">
+<link rel="canonical" href="https://huain12.github.io/html-media-tools/html-audio-player-generator/">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#07131f">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f2f9e8">
+<meta name="theme-color" content="#07131f">
+<!-- Google Search Console / Bing Webmaster verification: add meta tags here -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PlayTag">
+<meta property="og:title" content="Free HTML Audio Player Generator — Embed MP3 Audio Online | PlayTag">
+<meta property="og:description" content="Generate clean HTML5 audio player code with controls, autoplay, loop, muted and multiple MP3/OGG sources. Live preview, copy and download free.">
+<meta property="og:url" content="https://huain12.github.io/html-media-tools/html-audio-player-generator/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Free HTML Audio Player Generator — Embed MP3 Audio Online | PlayTag">
+<meta name="twitter:description" content="Generate clean HTML5 audio player code with controls, autoplay, loop, muted and multiple MP3/OGG sources. Live preview, copy and download free.">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="stylesheet" href="../assets/style.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EQZFM4MF0B"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-EQZFM4MF0B');</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "HTML Audio Player Generator", "applicationCategory": "DeveloperApplication", "operatingSystem": "Any (web browser)", "url": "https://huain12.github.io/html-media-tools/html-audio-player-generator/", "description": "Generate clean HTML5 audio player code with controls, autoplay, loop, muted and multiple MP3/OGG sources. Live preview, copy and download free.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why doesn't autoplay work on my audio player?", "acceptedAnswer": {"@type": "Answer", "text": "Browsers block autoplay with sound to protect users. Autoplay only starts reliably when the player is also muted, and on mobile it usually needs a tap first. Keep controls visible so visitors can start playback themselves."}}, {"@type": "Question", "name": "Which audio format should I use, MP3 or OGG?", "acceptedAnswer": {"@type": "Answer", "text": "MP3 plays everywhere. Adding an OGG version as a second source is a good fallback for open-source browsers. This generator adds the correct type attribute automatically from the file extension."}}, {"@type": "Question", "name": "Does the generated code work on WordPress and Blogger?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Paste it into a Custom HTML block in WordPress or the HTML view in Blogger. No JavaScript is required for the player itself."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://huain12.github.io/html-media-tools/"}, {"@type": "ListItem", "position": 2, "name": "HTML Audio Player Generator", "item": "https://huain12.github.io/html-media-tools/"}]}</script>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="logo" href="../"><svg width="34" height="34" viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#84cc16"/><stop offset=".55" stop-color="#38bdf8"/><stop offset="1" stop-color="#facc15"/></linearGradient></defs><rect x="3" y="3" width="42" height="42" rx="12" fill="url(#lg)"/><path d="M19 14 L35 24 L19 34 Z" fill="#07131f"/></svg>Play<span>Tag</span></a>
+<button class="nav-toggle" id="navToggle" aria-label="Open menu">☰ Menu</button>
+<nav class="nav-links" id="navLinks" aria-label="Main">
+<a href="../html-audio-player-generator/">HTML Audio Player</a><a href="../html-video-player-generator/">HTML Video Player</a><a href="../youtube-embed-code-generator/">YouTube Embed Code</a><a href="../articles/">Articles</a>
+<button class="theme-btn" id="themeBtn" type="button">🌗 Theme</button>
+</nav></div></header>
+<main class="wrap">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../">Home</a> › <span>HTML Audio Player Generator</span></nav>
+
+<section class="tool-head"><h1>🎵 HTML Audio Player Generator</h1>
+<p>Paste an MP3, OGG or WAV URL, choose controls, autoplay, loop and muted options, add a second source as a fallback, then copy clean HTML5 <code>&lt;audio&gt;</code> code. Everything runs locally in your browser — no uploads, no sign-up.</p></section>
+<div class="ad-slot" data-ad-size="728x90"><small>Advertisement</small></div>
+<section class="panel"><h2>Audio settings</h2>
+<div class="frow">
+<label class="f">Audio URL (MP3 / OGG / WAV)<input id="aSrc1" type="url" value="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"></label>
+<label class="f">Second source URL (optional fallback)<input id="aSrc2" type="url" placeholder="https://example.com/song.ogg"></label>
+</div>
+<div class="frow">
+<label class="f">Track title<input id="aTitle" type="text" value="SoundHelix Song 1"></label>
+<label class="f">Artist<input id="aArtist" type="text" value="T. Schürger"></label>
+<label class="f">Preload<select id="aPreload"><option value="metadata" selected>metadata (recommended)</option><option value="none">none (fastest page)</option><option value="auto">auto</option></select></label>
+</div>
+<div class="checks">
+<label><input type="checkbox" id="aControls" checked> Show controls</label>
+<label><input type="checkbox" id="aAutoplay"> Autoplay</label>
+<label><input type="checkbox" id="aLoop"> Loop</label>
+<label><input type="checkbox" id="aMuted"> Muted</label>
+<label><input type="checkbox" id="aResponsive" checked> Responsive width</label>
+</div>
+<p style="color:var(--muted);font-size:.92rem">Note: browsers block autoplay with sound. Autoplay only works reliably when <strong>Muted</strong> is also on.</p>
+</section>
+<section class="panel"><h2>Live preview</h2><div class="preview" id="aPreview"></div></section>
+<div class="ad-slot" data-ad-size="300x250"><small>Advertisement</small></div>
+<section class="panel"><h2>Generated HTML code</h2><pre class="code" id="aCode"></pre>
+<div class="btns"><button class="btn" data-copy="aCode">📋 Copy code</button>
+<button class="btn ghost" data-download="aCode" data-filename="audio-player.html">⬇ Download HTML</button>
+<button class="btn ghost" id="aReset" type="button">↺ Reset</button></div></section>
+<div class="share" aria-label="Share this page">
+<a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fhuain12.github.io%2Fhtml-media-tools%2Fhtml-audio-player-generator%2F&text=HTML%20Audio%20Player%20Generator" rel="noopener" target="_blank">Share on X</a>
+<a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fhuain12.github.io%2Fhtml-media-tools%2Fhtml-audio-player-generator%2F" rel="noopener" target="_blank">Facebook</a>
+<a href="https://wa.me/?text=HTML%20Audio%20Player%20Generator%20https%3A%2F%2Fhuain12.github.io%2Fhtml-media-tools%2Fhtml-audio-player-generator%2F" rel="noopener" target="_blank">WhatsApp</a>
+<button type="button" id="copyLink">Copy link</button></div>
+<section class="article"><h2>How to embed an MP3 in HTML</h2>
+<p>The HTML5 <code>&lt;audio&gt;</code> element plays sound natively in every modern browser — no plugins or JavaScript libraries needed. Add a <code>&lt;source&gt;</code> child for each file format and the browser picks the first one it can play, which is why offering MP3 plus OGG gives the widest support.</p>
+<h3>Step by step</h3><ol>
+<li>Host your audio file and copy its direct URL (it should end in .mp3, .ogg or .wav).</li>
+<li>Paste the URL above, add a title and artist so the player is labelled for visitors and screen readers.</li>
+<li>Keep <strong>controls</strong> on so people can play, pause and seek. Use <code>preload="metadata"</code> so the page stays fast.</li>
+<li>Copy the generated code into your page where the player should appear.</li></ol>
+<h3>Tips for a fast page</h3>
+<p>Audio files are heavy. Compress speech to 64–96 kbps MP3 and music to 128 kbps, and avoid <code>preload="auto"</code> unless the audio is the main content — it downloads the whole file before anyone presses play. For video, try our <a href="../html-video-player-generator/">HTML Video Player Generator</a>, and for YouTube use the <a href="../youtube-embed-code-generator/">YouTube Embed Code Generator</a>.</p></section>
+<section class="faq"><h2 style="margin:30px 0 16px">Frequently asked questions</h2><details><summary>Why doesn't autoplay work on my audio player?</summary><p>Browsers block autoplay with sound to protect users. Autoplay only starts reliably when the player is also muted, and on mobile it usually needs a tap first. Keep controls visible so visitors can start playback themselves.</p></details><details><summary>Which audio format should I use, MP3 or OGG?</summary><p>MP3 plays everywhere. Adding an OGG version as a second source is a good fallback for open-source browsers. This generator adds the correct type attribute automatically from the file extension.</p></details><details><summary>Does the generated code work on WordPress and Blogger?</summary><p>Yes. Paste it into a Custom HTML block in WordPress or the HTML view in Blogger. No JavaScript is required for the player itself.</p></details></section><div class="ad-slot" data-ad-size="468x60"><small>Advertisement</small></div><h2 style="margin-top:36px">More free media tools</h2><div class="grid"><a class="card reveal" href="../html-video-player-generator/"><span class="icon">🎬</span><h3>HTML Video Player Generator</h3><p>Build responsive HTML5 video player code with poster image, controls, autoplay, loop and multiple MP4/WebM sources. Live preview, copy and download.</p><span class="go">Open tool →</span></a><a class="card reveal" href="../youtube-embed-code-generator/"><span class="icon">▶️</span><h3>YouTube Embed Code Generator</h3><p>Create responsive YouTube embed code from any URL or video ID with start time, privacy-enhanced nocookie mode and fullscreen. Copy and download free.</p><span class="go">Open tool →</span></a></div><script>
+(function(){var ids=["aSrc1","aSrc2","aTitle","aArtist","aPreload","aControls","aAutoplay","aLoop","aMuted","aResponsive"];
+function val(id){var e=document.getElementById(id);return e.type==="checkbox"?e.checked:e.value;}
+function update(){var code=genAudio({sources:[val("aSrc1"),val("aSrc2")],title:val("aTitle"),artist:val("aArtist"),
+ preload:val("aPreload"),controls:val("aControls"),autoplay:val("aAutoplay"),loop:val("aLoop"),muted:val("aMuted"),responsive:val("aResponsive")});
+ document.getElementById("aCode").textContent=code;
+ document.getElementById("aPreview").innerHTML=code||"<p>Add an audio URL to preview.</p>";}
+ids.forEach(function(id){document.getElementById(id).addEventListener("input",update);document.getElementById(id).addEventListener("change",update);});
+document.getElementById("aReset").addEventListener("click",function(){location.reload();});
+update();})();
+</script>
+</main>
+<footer><div class="wrap foot">
+<a class="logo" href="../"><svg width="34" height="34" viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#84cc16"/><stop offset=".55" stop-color="#38bdf8"/><stop offset="1" stop-color="#facc15"/></linearGradient></defs><rect x="3" y="3" width="42" height="42" rx="12" fill="url(#lg)"/><path d="M19 14 L35 24 L19 34 Z" fill="#07131f"/></svg>Play<span>Tag</span></a>
+<a href="../about/">About</a><a href="../articles/">Articles</a>
+<a href="../privacy-policy/">Privacy Policy</a><a href="../terms/">Terms</a>
+<a href="../contact/">Contact</a>
+<a href="https://github.com/huain12/html-media-tools" rel="noopener">GitHub</a>
+<span>© 2026 PlayTag — free HTML media tools.</span>
+</div></footer>
+<script src="../assets/tools.js"></script>
+<script src="../assets/app.js"></script>
+<script src="../assets/ads.js" defer></script>
+</body>
+</html>

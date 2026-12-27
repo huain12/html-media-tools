@@ -1,0 +1,43 @@
+name: Extract zip
+on:
+  push:
+    branches: [main]
+    paths: ['html-media-tools.zip']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract zip to repo root
+        run: |
+          set -e
+          rm -rf _extract
+          mkdir _extract
+          unzip -o html-media-tools.zip -d _extract
+          src=_extract
+          if [ ! -f "$src/index.html" ]; then
+            dirs=$(find _extract -mindepth 1 -maxdepth 1 -type d | wc -l)
+            files=$(find _extract -mindepth 1 -maxdepth 1 -type f | wc -l)
+            if [ "$dirs" = "1" ] && [ "$files" = "0" ]; then
+              src=$(find _extract -mindepth 1 -maxdepth 1 -type d)
+            fi
+          fi
+          echo "Source: $src"
+          find "$src" -type f | head -n 100
+          rsync -a --exclude='.github/' --exclude='html-media-tools.zip' "$src"/ ./
+          rm -rf _extract
+          touch .nojekyll
+      - name: Commit extracted files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "Extract html-media-tools.zip"
+            git push
+          fi
